@@ -1,0 +1,296 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================================================
+   MaxRoc Design System — Latin America eCommerce Fulfillment
+   --------------------------------------------------------------------
+   Identity: Emerald (growth / cash on delivery) + Sunset Amber (LATAM
+   warmth) on refined ink-black surfaces. All colors HSL.
+   ===================================================================== */
+
+@layer base {
+  :root {
+    /* ----- Surfaces (Light mode) ----- */
+    --background: 40 20% 97%;          /* warm off-white */
+    --foreground: 160 15% 10%;         /* deep forest ink */
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 15% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 15% 10%;
+
+    /* ----- Brand ----- */
+    --primary: 152 72% 38%;            /* emerald — main action */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 152 75% 55%;
+
+    --secondary: 40 20% 92%;
+    --secondary-foreground: 160 15% 12%;
+
+    --muted: 40 15% 94%;
+    --muted-foreground: 160 8% 40%;
+
+    --accent: 32 95% 55%;              /* amber sunset */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 78% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 15% 88%;
+    --input: 40 15% 90%;
+    --ring: 152 72% 38%;
+
+    --radius: 0.6rem;
+
+    /* ----- Brand surfaces ----- */
+    --header: 160 18% 8%;              /* near-black ink */
+    --header-foreground: 0 0% 100%;
+    --surface: 0 0% 100%;
+    --surface-foreground: 160 15% 10%;
+
+    /* ----- Status & accents ----- */
+    --success: 152 72% 38%;
+    --success-foreground: 0 0% 100%;
+    --warning: 32 95% 55%;
+    --warning-foreground: 0 0% 100%;
+    --info: 200 90% 50%;
+    --info-foreground: 0 0% 100%;
+
+    --brand-emerald: 152 72% 38%;
+    --brand-emerald-soft: 152 60% 92%;
+    --brand-amber: 32 95% 55%;
+    --brand-amber-soft: 38 100% 95%;
+    --brand-orange: 32 95% 55%;        /* legacy alias */
+    --brand-cyan: 188 80% 45%;
+    --brand-blue: 215 85% 55%;
+    --brand-rose: 350 85% 60%;
+
+    --status-noreply: 200 90% 55%;
+    --status-confirmed: 152 72% 42%;
+    --status-wrong: 350 85% 58%;
+
+    /* ----- Gradients ----- */
+    --gradient-emerald: linear-gradient(135deg, hsl(152 75% 42%) 0%, hsl(165 70% 35%) 100%);
+    --gradient-amber: linear-gradient(135deg, hsl(32 95% 58%) 0%, hsl(22 95% 52%) 100%);
+    --gradient-latam: linear-gradient(135deg, hsl(152 72% 40%) 0%, hsl(32 95% 55%) 100%);
+    --gradient-hero:
+      radial-gradient(ellipse 70% 50% at 20% 0%, hsl(152 75% 35% / 0.45), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 85% 10%, hsl(32 95% 55% / 0.30), transparent 60%),
+      linear-gradient(180deg, hsl(160 25% 6%) 0%, hsl(160 25% 4%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(160 18% 12% / 0.7) 0%, hsl(160 18% 8% / 0.7) 100%);
+    --gradient-text-emerald: linear-gradient(135deg, hsl(152 75% 55%), hsl(165 70% 42%));
+    --gradient-text-latam: linear-gradient(135deg, hsl(32 100% 65%), hsl(152 75% 55%));
+
+    /* ----- Shadows ----- */
+    --shadow-emerald: 0 10px 30px -10px hsl(152 72% 38% / 0.45);
+    --shadow-amber: 0 10px 30px -10px hsl(32 95% 55% / 0.40);
+    --shadow-card: 0 12px 40px -16px hsl(160 30% 8% / 0.18);
+    --shadow-glow: 0 0 60px hsl(152 75% 45% / 0.25);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* ----- Sidebar ----- */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 160 8% 30%;
+    --sidebar-primary: 160 18% 10%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 40 20% 95%;
+    --sidebar-accent-foreground: 160 18% 10%;
+    --sidebar-border: 40 15% 88%;
+    --sidebar-ring: 152 72% 38%;
+  }
+
+  .dark {
+    /* ----- Dark mode (signature) ----- */
+    --background: 160 25% 6%;          /* deep ink */
+    --foreground: 40 15% 95%;
+
+    --card: 160 20% 10%;
+    --card-foreground: 40 15% 95%;
+
+    --popover: 160 20% 10%;
+    --popover-foreground: 40 15% 95%;
+
+    --primary: 152 75% 48%;
+    --primary-foreground: 160 25% 6%;
+    --primary-glow: 152 75% 60%;
+
+    --secondary: 160 15% 14%;
+    --secondary-foreground: 40 15% 95%;
+
+    --muted: 160 15% 12%;
+    --muted-foreground: 40 8% 65%;
+
+    --accent: 32 95% 60%;
+    --accent-foreground: 160 25% 6%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 15% 16%;
+    --input: 160 15% 14%;
+    --ring: 152 75% 48%;
+
+    --header: 160 25% 4%;
+    --header-foreground: 0 0% 100%;
+    --surface: 160 20% 10%;
+    --surface-foreground: 40 15% 95%;
+
+    --success: 152 75% 48%;
+    --warning: 32 95% 60%;
+    --info: 200 90% 60%;
+
+    --brand-emerald: 152 75% 48%;
+    --brand-emerald-soft: 152 60% 18%;
+    --brand-amber: 32 95% 60%;
+    --brand-amber-soft: 32 95% 16%;
+    --brand-orange: 32 95% 60%;
+    --brand-cyan: 188 80% 55%;
+    --brand-blue: 215 85% 60%;
+    --brand-rose: 350 85% 65%;
+
+    --status-noreply: 200 90% 60%;
+    --status-confirmed: 152 75% 48%;
+    --status-wrong: 350 80% 65%;
+
+    --shadow-emerald: 0 10px 40px -10px hsl(152 75% 48% / 0.55);
+    --shadow-amber: 0 10px 40px -10px hsl(32 95% 60% / 0.45);
+    --shadow-card: 0 20px 60px -20px hsl(0 0% 0% / 0.6);
+    --shadow-glow: 0 0 80px hsl(152 75% 48% / 0.30);
+
+    --sidebar-background: 160 25% 5%;
+    --sidebar-foreground: 40 15% 90%;
+    --sidebar-primary: 152 75% 48%;
+    --sidebar-primary-foreground: 160 25% 6%;
+    --sidebar-accent: 160 15% 12%;
+    --sidebar-accent-foreground: 40 15% 95%;
+    --sidebar-border: 160 15% 16%;
+    --sidebar-ring: 152 75% 48%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* =====================================================================
+   Global utilities (available everywhere — including the dashboard)
+   ===================================================================== */
+@layer utilities {
+  .bg-gradient-emerald { background: var(--gradient-emerald); }
+  .bg-gradient-amber   { background: var(--gradient-amber); }
+  .bg-gradient-latam   { background: var(--gradient-latam); }
+  .bg-gradient-hero    { background: var(--gradient-hero); }
+  .bg-gradient-card    { background: var(--gradient-card); }
+
+  .text-gradient-emerald {
+    background: var(--gradient-text-emerald);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .text-gradient-latam {
+    background: var(--gradient-text-latam);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .shadow-emerald { box-shadow: var(--shadow-emerald); }
+  .shadow-amber   { box-shadow: var(--shadow-amber); }
+  .shadow-card    { box-shadow: var(--shadow-card); }
+  .shadow-glow    { box-shadow: var(--shadow-glow); }
+  .transition-smooth { transition: var(--transition-smooth); }
+
+  /* Subtle dotted background pattern — used on hero / empty states */
+  .bg-grid-fade {
+    background-image:
+      radial-gradient(hsl(var(--primary) / 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}
+
+/* =====================================================================
+   Marketing home — same tokens, scoped surface override (deep ink)
+   ===================================================================== */
+@layer base {
+  .home-theme {
+    --background: 160 25% 5%;
+    --foreground: 40 15% 96%;
+    --card: 160 20% 10%;
+    --card-foreground: 40 15% 96%;
+    --popover: 160 20% 10%;
+    --popover-foreground: 40 15% 96%;
+    --primary: 152 75% 48%;
+    --primary-foreground: 160 25% 6%;
+    --secondary: 160 15% 14%;
+    --secondary-foreground: 40 15% 96%;
+    --muted: 160 15% 12%;
+    --muted-foreground: 40 8% 70%;
+    --accent: 32 95% 60%;
+    --accent-foreground: 160 25% 6%;
+    --border: 160 15% 18%;
+    --input: 160 15% 18%;
+    --ring: 152 75% 48%;
+    --radius: 1rem;
+
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer utilities {
+  /* Home-only legacy aliases so existing components keep working */
+  .home-theme .bg-hero          { background: var(--gradient-hero); }
+  .home-theme .bg-amber-gradient { background: var(--gradient-latam); }
+  .home-theme .text-gradient-amber {
+    background: var(--gradient-text-latam);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .home-theme .glass {
+    background: hsl(160 20% 14% / 0.55);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid hsl(152 30% 28% / 0.4);
+  }
+
+  .home-theme .orbit-ring {
+    position: absolute;
+    border: 1px dashed hsl(152 60% 50% / 0.25);
+    border-radius: 9999px;
+    pointer-events: none;
+  }
+
+  @keyframes home-float-y {
+    0%, 100% { transform: translateY(0px); }
+    50%      { transform: translateY(-14px); }
+  }
+  .home-theme .animate-float { animation: home-float-y 6s ease-in-out infinite; }
+
+  @keyframes home-spin-slow {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+  }
+  .home-theme .animate-spin-slow { animation: home-spin-slow 60s linear infinite; }
+
+  @keyframes home-marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  .home-theme .animate-marquee { animation: home-marquee 35s linear infinite; }
+
+  @keyframes home-fade-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .home-theme .animate-fade-up { animation: home-fade-up 0.7s ease-out both; }
+}
